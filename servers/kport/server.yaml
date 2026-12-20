@@ -1,0 +1,17 @@
+name: kport
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - korea
+    - open-data
+    - government
+    - remote
+about:
+  title: KPort
+  description: Use Korea's official services and public data - weather, transit, clinics, real-estate prices, payroll and tax, business checks, English addresses.
+  icon: https://www.google.com/s2/favicons?domain=kport.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://kport.ai/mcp
